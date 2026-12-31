@@ -148,17 +148,17 @@ document.addEventListener("DOMContentLoaded", () => {
   // Apply a palette: sets <html data-palette>, ticks the active menu item,
   // updates the swatch on the button and remembers the choice in localStorage.
   function setPalette(p) {
-    const pal = PALETTES.find(x => x[0] === p) || PALETTES[0];
+    const pal = PALETTES.find(x => x[0] === p) || PALETTES.find(x => x[0] === 'mint');
     document.documentElement.dataset.palette = pal[0];
     document.querySelectorAll('#paletteList button').forEach(b => b.setAttribute('aria-checked', b.dataset.palette === pal[0]));
     const sw = document.getElementById('palSw');
     if (sw) sw.style.cssText = `--sw1:${pal[2]};--sw2:${pal[3]}`;
-    try { localStorage.setItem('palette2', pal[0]); } catch (e) {}
+    try { localStorage.setItem('palette3', pal[0]); } catch (e) {}
   }
   // Builds the palette dropdown list, opens/closes it, and applies a palette on click.
   function initPalettes() {
     const btn = document.getElementById('paletteBtn'), list = document.getElementById('paletteList');
-    if (!btn) { setPalette(document.documentElement.dataset.palette || 'cream'); return; }
+    if (!btn) { setPalette(document.documentElement.dataset.palette || 'mint'); return; }
     list.innerHTML = '<li class="menu-title" role="presentation">Color palette</li>';
     PALETTES.forEach(([id, name, a, b]) => {
       const li = document.createElement('li'); li.setAttribute('role', 'none');
@@ -183,7 +183,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // Clicking anywhere outside the dropdown closes it.
     document.addEventListener('click', e => { if (!list.hidden && !e.target.closest('.palette-menu')) open(false); }, true);
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !list.hidden) { open(false); btn.focus(); } });
-    setPalette(document.documentElement.dataset.palette || 'cream');
+    setPalette(document.documentElement.dataset.palette || 'mint');
   }
   document.addEventListener('DOMContentLoaded', () => {
     initPalettes();
