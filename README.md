@@ -1,11 +1,10 @@
-# Syed-mohammed-mujahid---Portfolio-v2.0
 # Syed Mohammed Mujahid | Portfolio v2.0
 
 A personal portfolio website with **two modes in one site**: **Data Science / AI** and **Python & Java Full Stack Developer**. Switch between them with one button and the whole site changes: headline, skills, charts, projects and more.
 
 Built with plain **HTML, CSS and JavaScript**. There is no framework, no build step and no dependencies to install.
 
-> **Live site:**(https://mohammedmujahid.vercel.app/)
+> **Live site:** _add your Vercel or GitHub Pages link here_
 
 ---
 
@@ -16,13 +15,13 @@ Built with plain **HTML, CSS and JavaScript**. There is no framework, no build s
 - Your choice is remembered the next time you visit.
 
 **Design**
-- Warm **Cream** colour palette by default, plus 12 more palettes in a dropdown (Indigo, Ocean, Emerald, Graphite, Plum, Sunset, Rose, Forest, Midnight, Arctic, Amber, Coral).
+- Warm **Cream** colour palette by default, plus 18 more palettes in a dropdown (six light ones: Sage, Blush, Sky, Lavender, Mint, Sand; and Indigo, Ocean, Emerald, Graphite, Plum, Sunset, Rose, Forest, Midnight, Arctic, Amber, Coral).
 - "Liquid glass" buttons, menus and cards with soft blur, highlights and shadows.
 - Smooth animations: scroll reveals, count-up numbers, animated underlines and pop-in skill chips.
 - Respects the "reduce motion" setting on a visitor's device.
 
 **Sections**
-- **Home:** big title, typing effect for job roles, resume download, profile photo (click to enlarge) and a live model-training chart.
+- **Home:** big title, typing effect for job roles, resume download and a profile photo (click to enlarge) that fills the right half of the screen on desktop. Full Stack mode adds a code card.
 - **About:** short bio and key numbers.
 - **Education and certifications:** timeline (B.E., final-year project, VTU internship at Prinston Smart Engineers, ongoing DataMites AI Engineer program) and certificates.
 - **Skills:** grouped skill chips for each mode.
