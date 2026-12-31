@@ -905,3 +905,50 @@ a, button { -webkit-tap-highlight-color: transparent; }
   .pal-list button .check { display: none; }
   .pal-list button[aria-checked="true"] .pal-sw { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--accent); }
 }
+
+/* Light palettes: like Cream, they set the page colors too and stay light on dark-mode devices. */
+:root[data-palette="sage"] {
+  --accent-base: #3f6247; --signal-base: #8a6a2f; --c3-base: #b7791f; --accent: var(--accent-base); --signal: var(--signal-base); --c3: var(--c3-base);
+  --bg: #eef3ea; --surface: #fbfdf9; --ink: #243026; --muted: #5c6a5e; --line: #d5e0d0; --on-accent: #fbfdf9;
+  --glass-edge: color-mix(in srgb, #fff 80%, transparent); --glass-hi: rgba(255, 255, 255, .95);
+}
+:root[data-palette="blush"] {
+  --accent-base: #9d3f5c; --signal-base: #a85a3a; --c3-base: #b7791f; --accent: var(--accent-base); --signal: var(--signal-base); --c3: var(--c3-base);
+  --bg: #fbeef0; --surface: #fffafa; --ink: #33252a; --muted: #76606a; --line: #efd5da; --on-accent: #fffafa;
+  --glass-edge: color-mix(in srgb, #fff 80%, transparent); --glass-hi: rgba(255, 255, 255, .95);
+}
+:root[data-palette="sky"] {
+  --accent-base: #1f5f99; --signal-base: #0f766e; --c3-base: #b7791f; --accent: var(--accent-base); --signal: var(--signal-base); --c3: var(--c3-base);
+  --bg: #ebf4fc; --surface: #fafdff; --ink: #1e2a38; --muted: #576779; --line: #d0e2f2; --on-accent: #fafdff;
+  --glass-edge: color-mix(in srgb, #fff 80%, transparent); --glass-hi: rgba(255, 255, 255, .95);
+}
+:root[data-palette="lavender"] {
+  --accent-base: #5b47a5; --signal-base: #9c3f86; --c3-base: #b7791f; --accent: var(--accent-base); --signal: var(--signal-base); --c3: var(--c3-base);
+  --bg: #f2eefb; --surface: #fdfcff; --ink: #2a2638; --muted: #67617a; --line: #ded6f2; --on-accent: #fdfcff;
+  --glass-edge: color-mix(in srgb, #fff 80%, transparent); --glass-hi: rgba(255, 255, 255, .95);
+}
+:root[data-palette="mint"] {
+  --accent-base: #0f6b57; --signal-base: #2f6690; --c3-base: #b7791f; --accent: var(--accent-base); --signal: var(--signal-base); --c3: var(--c3-base);
+  --bg: #e9f7f2; --surface: #f9fefc; --ink: #1f302b; --muted: #546b63; --line: #cdeade; --on-accent: #f9fefc;
+  --glass-edge: color-mix(in srgb, #fff 80%, transparent); --glass-hi: rgba(255, 255, 255, .95);
+}
+:root[data-palette="sand"] {
+  --accent-base: #8a5a2b; --signal-base: #4f6d5a; --c3-base: #b7791f; --accent: var(--accent-base); --signal: var(--signal-base); --c3: var(--c3-base);
+  --bg: #f5ede0; --surface: #fefaf3; --ink: #332b21; --muted: #74675a; --line: #e6d6bd; --on-accent: #fefaf3;
+  --glass-edge: color-mix(in srgb, #fff 80%, transparent); --glass-hi: rgba(255, 255, 255, .95);
+}
+
+/* ---------- Home: photo fills the right half and fades to the left (desktop) ---------- */
+:root[data-role="ds"] .hero-visual { padding-bottom: 0; }
+@media (min-width: 901px) {
+  .hero { position: relative; max-width: none; grid-template-columns: 1fr 1fr; gap: 0;
+    padding-left: clamp(24px, 4vw, 64px); padding-right: 0; }
+  .hero-text { position: relative; z-index: 1; padding-right: 24px; }
+  /* static, so the photo and code card are positioned against the whole hero */
+  .hero .hero-visual { position: static; transform: none; max-width: none; padding: 0; }
+  .hero .profile-image { position: absolute; top: 0; right: 0; width: 50%; height: 100%; max-width: none; aspect-ratio: auto;
+    margin: 0; border: 0; border-radius: 0; translate: none; object-fit: cover; object-position: 50% 20%;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 45%); mask-image: linear-gradient(to right, transparent, #000 45%); }
+  .hero .profile-image:hover { transform: none; }
+  .hero .code-card { left: auto; right: 32px; bottom: 32px; z-index: 1; }
+}
