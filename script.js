@@ -135,7 +135,9 @@ document.addEventListener("DOMContentLoaded", () => {
   // The colors shown here are only for the swatches; the real values are the
   // :root[data-palette="..."] rules in style.css.
   const PALETTES = [
-    ['cream', 'Cream', '#5b4636', '#a8692a'], ['indigo', 'Indigo', '#4f46e5', '#0d9488'],
+    ['cream', 'Cream', '#5b4636', '#a8692a'],
+    ['sage', 'Sage', '#3f6247', '#8a6a2f'], ['blush', 'Blush', '#9d3f5c', '#a85a3a'], ['sky', 'Sky', '#1f5f99', '#0f766e'], ['lavender', 'Lavender', '#5b47a5', '#9c3f86'], ['mint', 'Mint', '#0f6b57', '#2f6690'], ['sand', 'Sand', '#8a5a2b', '#4f6d5a'],
+    ['indigo', 'Indigo', '#4f46e5', '#0d9488'],
     ['ocean', 'Ocean', '#0b5fa5', '#0891b2'],
     ['emerald', 'Emerald', '#047857', '#0e7490'], ['graphite', 'Graphite', '#334155', '#b45309'],
     ['plum', 'Plum', '#7e22ce', '#db2777'], ['sunset', 'Sunset', '#c2410c', '#be185d'],
